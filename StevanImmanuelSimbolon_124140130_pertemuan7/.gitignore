@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+**/venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache, test & build
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Database lokal
+*.sqlite
+*.db
+
+# Frontend / Node
+node_modules/
